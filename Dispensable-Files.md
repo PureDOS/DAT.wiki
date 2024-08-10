@@ -2,8 +2,15 @@ This page contains lists of common files and filetypes that can be omitted from 
 
 ## General
 The following files/filetypes are unnecessary and can be removed:
-- `EREGCARD.EXE` (Electronic registration cards - note that some .bat files may need to be edited so they'll stop running these whenever the game is launched)
-- `ORDERFRM.TXT` (as well as other text files that were meant to be physically printed, filled out, and mailed to the game publisher)
+- `EREGCARD.EXE` and `EREGCARD.INI` - Electronic registration cards. Note that some .bat files may need to be edited so they'll stop running these whenever the game is launched
+- `LICENSE.DOC` and similar text files with licenses
+- `ORDERFRM.TXT` as well as other text files that were meant to be physically printed, filled out, and mailed to the game publisher
+- `.BAT` files that aren't helpful
+- `.CFG`, `.INI`, and other types of configuration files that can vary and aren't needed to run the game
+- `.EXE` and `.DLL` files that only run in Windows
+- `.PIF` shortcut files
+- Files related to obsolete online multiplayer services such as DWANGO and TEN (Total Entertainment Network)
+- Readme and documentation files are helpful, but can be removed if necessary for compatibility between different releases
 
 ## GOG Variants
 The following files/filetypes appear in some way in most GOG installations, but are unnecessary for this project and can be removed:
