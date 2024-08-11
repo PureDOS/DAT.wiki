@@ -10,6 +10,7 @@ The following files/filetypes are unnecessary and can be removed:
 - `.EXE` and `.DLL` files that only run in Windows
 - `.PIF` shortcut files
 - Files related to obsolete online multiplayer services such as DWANGO and TEN (Total Entertainment Network)
+- `FILE_ID.DIZ` - these are simple text files used to describe the contents of an archive.
 - Readme and documentation files are helpful, but can be removed if necessary for compatibility between different releases
 
 ## GOG Variants
