@@ -8,7 +8,7 @@ Pull requests and comment tags in the DATs themselves may have info such as "mat
 ### TGOD
 Pull requests and comment tags in the DATs themselves may have info such as "installed from floppy disks matching TGOD ID: ####" - `TGOD` is an abbreviation of `The Good Old Days`, which is an internet database for DOS-based floppy disks. The ID numbers are for specific entries in said database.
 
-For example, a pull request or comment tag for [Rise of the Dragon](https://www.mobygames.com/game/98/rise-of-the-dragon/) could say "installed from floppy disks matching TGOD ID: 744" - the [Rise of the Dragon entry on The Good Old Days](https://www.goodolddays.net/diskimages/id%2C340/) lists the following information for **Rise of the Dragon (ID: 744)**:
+For example, a pull request or comment tag for [Rise of the Dragon](https://www.mobygames.com/game/98/rise-of-the-dragon/) could say "installed from floppy disks matching TGOD ID: 744" - the [Rise of the Dragon entry on The Good Old Days](https://www.goodolddays.net/diskimages/id%2C744/) lists the following information for **Rise of the Dragon (ID: 744)**:
 ```
 Rise of the Dragon (ID: 744)
 Disks: 7 x 5.25" DS HD (1200kB)
