@@ -1,20 +1,21 @@
-This page contains lists of common files and filetypes that can be omitted from the DOSZ packs.
+This page contains lists of common files and file types that can be omitted from the DOSZ packs.
 
 ## General
-The following files/filetypes are unnecessary and can be removed:
-- `EREGCARD.EXE` and `EREGCARD.INI` - Electronic registration cards. Note that some .bat files may need to be edited so they'll stop running these whenever the game is launched
+Files that can vary for each player, such as `.CFG` and `.INI` configuration files, will commonly be removed so it's more convenient for people to build the DOSZ. In some cases, these files may go in the DOSC instead. In other cases, they may be removed entirely - for example, `EREGCARD.INI`, a file containing information for electronic registration cards. Sometimes they may need to stay in the DOSZ if they contain something essential for the game to run, such as a CD path.
+
+With files that don't vary, it's generally fine to conserve even the most minor ones, since they can be of historical interest. However, sometimes removing files can help make different releases compatible with each other. The following files/file types are examples of things that can be removed if necessary:
+- `EREGCARD.EXE` - Electronic registration cards. Note that some `.BAT` files may need to be edited so they'll stop running these whenever the game is launched
+- `FILE_ID.DIZ` - These are simple text files used to describe the contents of an archive
 - `LICENSE.DOC` and similar text files with licenses
 - `ORDERFRM.TXT`, `ORDER.FRM`, or other text files that were meant to be physically printed, filled out, and mailed to the game publisher
-- `.BAT` files that aren't helpful
-- `.CFG`, `.INI`, and other types of configuration files that can vary and aren't needed to run the game
+- `.BAT` files that aren't helpful. Note that these sometimes have very minor differences between releases, or from player to player - an empty line may be missing at the end, for example, or a word may have different capitalization
 - `.EXE` and `.DLL` files that only run in Windows
 - `.PIF` shortcut files
 - Files related to obsolete online multiplayer services such as DWANGO and TEN (Total Entertainment Network)
-- `FILE_ID.DIZ` - these are simple text files used to describe the contents of an archive.
-- Readme and documentation files are helpful, but can be removed if necessary for compatibility between different releases
+- Readme and game documentation files. These are especially helpful, so they should be kept if possible
 
 ## GOG Variants
-The following files/filetypes appear in some way in most GOG installations, but are unnecessary for this project and can be removed:
+The following files/file types appear in some way in most GOG installations, but are unnecessary for this project and can be removed:
 - `DOSBOX` (sub-directory)
   - `Documentation` (sub-directory)
     - `dosbox_AUTHORS.txt` or `AUTHORS.txt`
