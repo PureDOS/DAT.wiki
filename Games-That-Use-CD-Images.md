@@ -26,6 +26,10 @@
 | Quake II                                                     |          | Yes      |          | Only needs music files, not CUE/BIN                       |
 | Quake II Mission Pack: Ground Zero                           |          | Yes      |          | Only needs music files, not CUE/BIN                       |
 | Quake II Mission Pack: The Reckoning                         |          | Yes      |          | Only needs music files, not CUE/BIN                       |
+| Rayman                                                       | Yes      | Yes      |          |                                                           |
+| Rayman 60 Levels                                             | Yes      | Yes      |          |                                                           |
+| Rayman by His Fans                                           | Yes      | Yes      |          |                                                           |
+| Rayman Designer                                              | Yes      | Yes      |          |                                                           |
 | Realms of the Haunting                                       | Yes      |          | Yes      | Star Trek demo. No-CD setup is possible                   |
 | Redneck Deer Huntin'                                         | Yes      |          | Yes      | 4 demos, Acrobat Reader                                   |
 | Redneck Rampage                                              |          | Yes      |          |                                                           |
@@ -38,4 +42,7 @@
 | Stonekeep                                                    | Yes      |          | Yes      | Acrobat Reader. No-CD setup may be possible?              |
 | Super Street Fighter II Turbo                                | Yes      | Yes      |          |                                                           |
 | System Shock                                                 | Yes      |          |          | No-CD setup is possible                                   |
+| Tomb Raider                                                  | Yes      | Yes      |          |                                                           |
+| Tomb Raider: Unfinished Business                             | Yes      | Yes      |          |                                                           |
 | Warcraft II: Tides of Darkness + Beyond the Dark Portal      | Yes      | Yes      |          |                                                           |
+| William Shatner's TekWar                                     | Yes      | Yes      |          |                                                           |
