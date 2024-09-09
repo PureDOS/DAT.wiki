@@ -16,6 +16,9 @@
 | Hexen: Beyond Heretic                                        |          | Yes      |          |                                                           |
 | Hexen II                                                     |          | Yes      |          | Only needs music files, not CUE/BIN                       |
 | Hexen II Mission Pack: Portal of Praevus                     |          | Yes      |          | Only needs music files, not CUE/BIN                       |
+| Legend of Kyrandia, The: Book One                            | Yes      |          | Yes      | Dune 2 preview                                            |
+| Legend of Kyrandia, The: Book Two - The Hand of Fate         | Yes      |          |          |                                                           |
+| Legend of Kyrandia, The: Book Three - Malcolm's Revenge      | Yes      |          | Yes      | Sound Blaster Windows drivers                                     |
 | Malice                                                       |          | Yes      |          |                                                           |
 | Might and Magic: World of Xeen - CD-ROM Version              | Yes      | Yes      |          |                                                           |
 | Panzer General: CD-ROM Version                               | Yes      |          | Yes      | Acrobat Reader. No-CD setup may be possible?              |
@@ -48,9 +51,7 @@
 | William Shatner's TekWar                                     | Yes      | Yes      |          |                                                           |
 
 ### Games that use a no-CD setup
-
 These games were sourced from a CD, and normally require the disc to run, but have been set up otherwise. Sometimes this is as simple as manually copying/extracting files from the disc, but more complicated steps may be involved.
-
 - Day of the Tentacle
 - Elder Scrolls II, The: Daggerfall
 - Sam & Max Hit the Road
