@@ -46,3 +46,13 @@
 | Tomb Raider: Unfinished Business                             | Yes      | Yes      |          |                                                           |
 | Warcraft II: Tides of Darkness + Beyond the Dark Portal      | Yes      | Yes      |          |                                                           |
 | William Shatner's TekWar                                     | Yes      | Yes      |          |                                                           |
+
+### Games that use a no-CD setup
+
+These games were sourced from a CD, and normally require the disc to run, but have been set up otherwise. Sometimes this is as simple as manually copying/extracting files from the disc, but more complicated steps may be involved.
+
+- Day of the Tentacle
+- Elder Scrolls II, The: Daggerfall
+- Sam & Max Hit the Road
+- Ultima Underworld: The Stygian Abyss
+- Ultima Underworld II: Labyrinth of Worlds
