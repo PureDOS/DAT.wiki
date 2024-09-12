@@ -1,5 +1,6 @@
 | Game                                                         | Needs CD | CD Audio | CD Bloat | Notes                                                     |
 | ------------------------------------------------------------ | -------- | -------- | -------- | --------------------------------------------------------- |
+| Beast Within, The: A Gabriel Knight Mystery                  | Yes      |          | Yes      | VESA drivers                                              |
 | Bedlam                                                       |          | Yes      |          |                                                           |
 | Bubble Bobble also featuring Rainbow Islands                 | Yes      |          |          | CD image is small (42.5 MB)                               |
 | Bust-A-Move 2: Arcade Edition                                | Yes      | Yes      |          |                                                           |
@@ -12,6 +13,9 @@
 | Elder Scrolls Legend, An: Battlespire                        |          | Yes      |          | Movie files on CD                                         |
 | Elder Scrolls, The: Arena                                    | Yes      |          | Yes      | NCAA 2 demo                                               |
 | Gabriel Knight: Sins of the Fathers                          |          |          | Yes      | Gravis and VESA drivers. Movie files on CD                |
+| Gobliiins                                                    | Yes      | Yes      | Yes      | 5 demos                                                   |
+| Gobliins 2: The Prince Buffoon                               | Yes      | Yes      | Yes      | 4 demos                                                   |
+| Goblins 3                                                    | Yes      | Yes      |          |                                                           |
 | Heroes of Might and Magic                                    | Yes      |          |          |                                                           |
 | Heroes of Might and Magic II: The Succession Wars            | Yes      | Yes      |          |                                                           |
 | Hexen: Beyond Heretic                                        |          | Yes      |          |                                                           |
@@ -21,7 +25,8 @@
 | Legend of Kyrandia, The: Book Two - The Hand of Fate         | Yes      |          |          |                                                           |
 | Legend of Kyrandia, The: Book Three - Malcolm's Revenge      | Yes      |          | Yes      | Sound Blaster Windows drivers                             |
 | Malice                                                       |          | Yes      |          |                                                           |
-| Might and Magic: World of Xeen                               | Yes      | Yes      | Yes      | 8 demos. Doesn't work with CHDtoOGG                       |
+| Might and Magic: World of Xeen                               | Yes      | Yes      | Yes      | 8 demos                                                   |
+| Pandora Directive, The                                       | Yes      |          | Yes      | Drivers                                                   |
 | Panzer General                                               | Yes      |          | Yes      | Acrobat Reader. No-CD setup may be possible?              |
 | Powerslave                                                   | Yes      | Yes      |          |                                                           |
 | Quake                                                        |          | Yes      |          |                                                           |
@@ -38,7 +43,7 @@
 | Redneck Deer Huntin'                                         | Yes      |          | Yes      | 4 demos, Acrobat Reader                                   |
 | Redneck Rampage                                              |          | Yes      |          |                                                           |
 | Redneck Rampage Rides Again                                  |          | Yes      |          |                                                           |
-| Secret of Monkey Island, The                                 | Yes      | Yes      |          | Doesn't work with CHDtoOGG                                |
+| Secret of Monkey Island, The                                 | Yes      | Yes      |          |                                                           |
 | Shadow Warrior                                               |          | Yes      | Yes      | 10 shareware games, misc. goodies                         |
 | Star Wars: Dark Forces                                       | Yes      |          | Yes      | 2 demos                                                   |
 | Star Wars: TIE Fighter - Collector's CD-ROM                  | Yes      |          |          |                                                           |
@@ -48,6 +53,7 @@
 | System Shock                                                 | Yes      |          |          | No-CD setup is possible                                   |
 | Tomb Raider                                                  | Yes      | Yes      |          |                                                           |
 | Tomb Raider: Unfinished Business                             | Yes      | Yes      |          |                                                           |
+| Under a Killing Moon                                         | Yes      |          | Yes      | VESA drivers                                              |
 | Warcraft II: Tides of Darkness + Beyond the Dark Portal      | Yes      | Yes      |          |                                                           |
 | William Shatner's TekWar                                     | Yes      | Yes      |          |                                                           |
 
