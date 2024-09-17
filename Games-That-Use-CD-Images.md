@@ -1,5 +1,5 @@
 | Game                                                         | Needs CD | CD Audio | Notes                                    |
-|--------------------------------------------------------------|----------|----------|------------------------------------------|
+| ------------------------------------------------------------ | -------- | -------- | ---------------------------------------- |
 | Beast Within, The: A Gabriel Knight Mystery                  | Yes      |          |                                          |
 | Bedlam                                                       |          | Yes      |                                          |
 | Bubble Bobble also featuring Rainbow Islands                 | Yes      |          |                                          |
@@ -8,7 +8,7 @@
 | Command & Conquer: Red Alert + Counterstrike + The Aftermath | Yes      |          |                                          |
 | Dark Seed                                                    | Yes      |          | No-CD setup may be possible?             |
 | Descent II                                                   | Yes      | Yes      |                                          |
-| Duke Nukem 3D: Atomic Edition                                | Yes      |          |                                          |
+| Duke Nukem 3D: Atomic Edition                                | Yes      | Yes      | Only 1 audio track, doesn't play in-game |
 | Elder Scrolls Adventures, The: Redguard                      |          | Yes      | Movie files on CD                        |
 | Elder Scrolls Legend, An: Battlespire                        |          | Yes      | Movie files on CD                        |
 | Elder Scrolls, The: Arena                                    | Yes      |          |                                          |
