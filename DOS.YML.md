@@ -10,8 +10,7 @@ That page should be read first.
 
 This table shows how `cpu_year` corresponds to `cpu_cycles`. This information can be found in the source code here:
 
-- https://github.com/schellingb/dosbox-pure/blob/main/dosbox_pure_libretro.cpp#L78
-- https://github.com/schellingb/dosbox-pure/blob/main/dosbox_pure_libretro.cpp#L591
+- https://github.com/schellingb/dosbox-pure/blob/main/dosbox_pure_libretro.cpp#L590
 
 | cpu_year | cpu_cycles |
 | -------- | ---------- |
