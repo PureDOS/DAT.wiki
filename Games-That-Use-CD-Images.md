@@ -4,7 +4,8 @@
 | Bedlam                                                       |          | Yes      |                                          |
 | Bubble Bobble also featuring Rainbow Islands                 | Yes      |          |                                          |
 | Bust-A-Move 2: Arcade Edition                                | Yes      | Yes      |                                          |
-| Command & Conquer + The Covert Operations                    | Yes      |          | No-CD setup is possible, but complicated |
+| Command & Conquer                                            | Yes      |          | No-CD setup is possible, but complicated |
+| Command & Conquer: The Covert Operations                     | Yes      |          |                                          |
 | Command & Conquer: Red Alert + Counterstrike + The Aftermath | Yes      |          |                                          |
 | Dark Seed                                                    | Yes      |          | No-CD setup may be possible?             |
 | Descent II                                                   | Yes      | Yes      |                                          |
@@ -12,6 +13,7 @@
 | Elder Scrolls Adventures, The: Redguard                      |          | Yes      | Movie files on CD                        |
 | Elder Scrolls Legend, An: Battlespire                        |          | Yes      | Movie files on CD                        |
 | Elder Scrolls, The: Arena                                    | Yes      |          |                                          |
+| Even More Incredible Machine, The                            |          | Yes      |                                          |
 | Gabriel Knight: Sins of the Fathers                          |          |          | Movie files on CD                        |
 | Gobliiins                                                    | Yes      | Yes      |                                          |
 | Gobliins 2: The Prince Buffoon                               | Yes      | Yes      |                                          |
@@ -21,11 +23,14 @@
 | Hexen: Beyond Heretic                                        |          | Yes      |                                          |
 | Hexen II                                                     |          | Yes      | Only needs music files, not CUE/BIN      |
 | Hexen II Mission Pack: Portal of Praevus                     |          | Yes      | Only needs music files, not CUE/BIN      |
+| Incredible Machine 2, The                                    |          | Yes      |                                          |
 | Legend of Kyrandia, The: Book One                            | Yes      |          |                                          |
 | Legend of Kyrandia, The: Book Two - The Hand of Fate         | Yes      |          |                                          |
 | Legend of Kyrandia, The: Book Three - Malcolm's Revenge      | Yes      |          |                                          |
+| Lemmings                                                     | Yes      | Yes      |                                          |
 | Malice                                                       |          | Yes      |                                          |
 | Might and Magic: World of Xeen                               | Yes      | Yes      |                                          |
+| Oh No! More Lemmings                                         | Yes      | Yes      |                                          |
 | Pandora Directive, The                                       | Yes      |          |                                          |
 | Panzer General                                               | Yes      |          | No-CD setup may be possible?             |
 | Powerslave                                                   | Yes      | Yes      |                                          |
