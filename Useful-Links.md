@@ -45,6 +45,7 @@
 - [Finding Good Single Player Maps - QuakeOne](https://quakeone.com/forum/quake-talk/single-player/229-finding-good-single-player-maps)
 - [Quaddicted](https://www.quaddicted.com/)
 - [Quake - ModDB](https://www.moddb.com/games/quake)
+- [Vanilla Quake Maps - Slipseer](https://www.slipseer.com/index.php?resources/categories/vanilla.3/)
 
 ### Unlimited Adventures
 - [UA File Archive - Gold Box Games](https://uafa.goldbox.games/)
