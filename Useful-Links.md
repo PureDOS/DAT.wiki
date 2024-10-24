@@ -9,6 +9,8 @@
 - [List of GOG games using DOSBox - GOG Forums](https://www.gog.com/forum/general/list_of_gog_games_using_dosbox/page1)
 - [Master listing of all IBM PC/DOS games - Total DOS Collection](http://www.totaldoscollection.org/nugnugnug/)
 - [MobyGames](https://www.mobygames.com/)
+- [The Patches Scrolls](https://www.patches-scrolls.de/)
+- [The Patches Scrolls (Old Website)](https://patches-scrolls.com/game_index.php)
 - [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Home)
 - [TOPBENCH | A benchmark tool for PC retrocomputing](https://dosbenchmark.wordpress.com/)
 - [Unofficial DOS conversions of games - VOGONS](https://www.vogons.org/viewtopic.php?t=87925)
