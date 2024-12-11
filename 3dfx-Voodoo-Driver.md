@@ -1,0 +1,18 @@
+The file GLIDE2X.OVL from a 3dfx driver package often needs to get added to a DOS game package that uses 3dfx Voodoo graphics rendering.
+
+Here is a list of websites with downloads containing GLIDE2X.OVL. Some of the entries provide the exact same file (notice the size/checksums being equal). The list is sorted by file date (if known). So far, file size uniquely identifies a version of GLIDE2X.OVL.
+
+Site Link|Download Link|Size|KnownFileDateTime|CRC|MD5|SHA1
+---|---|---|---|---|---|---
+[FalconFly](https://falconfly.vogonswiki.com/voodoo1.html)|[voodoo1-30100.zip](https://falconfly.vogonswiki.com/downloads/voodoo1-30100.zip)|195815|1999-04-29 15:41:06|a85e0be1|bd959bf20cc761c90d87ca4fd7ce0911|b577e1d104a0ff5ea04cc2f7fd0e988e76e65593
+[soggi](https://soggi.org/drivers/3dfx-voodoo.htm)|[3dfx_Voodoo-Graphics_3.01.00_Win9x.7z](https://soggi.org/files/driver/3dfx_Voodoo-Graphics_3.01.00_Win9x.7z)|195815|1999-04-29 15:41:06|a85e0be1|bd959bf20cc761c90d87ca4fd7ce0911|b577e1d104a0ff5ea04cc2f7fd0e988e76e65593
+[FalconFly](https://falconfly.vogonswiki.com/voodoo1.html)|[voodoo1-30001.zip](https://falconfly.vogonswiki.com/downloads/voodoo1-30001.zip)|389883|1998-07-07 06:25:36|d62f0cc3|ba2d5c29215af92b22e4a3cae95609cd|fcf20e6ec68f5fd664425e1544cea48f77a10b08
+[FalconFly](https://falconfly.vogonswiki.com/voodoo1.html)|[diamond-voodoo1-1600.zip](https://falconfly.vogonswiki.com/downloads/diamond-voodoo1-1600.zip)|389883|1998-07-07 06:25:36|d62f0cc3|ba2d5c29215af92b22e4a3cae95609cd|fcf20e6ec68f5fd664425e1544cea48f77a10b08
+[FalconFly](https://falconfly.vogonswiki.com/voodoo1.html)|[voodoo1-216.zip](https://falconfly.vogonswiki.com/downloads/voodoo1-216.zip)|389883|1998-07-07 06:25:36|d62f0cc3|ba2d5c29215af92b22e4a3cae95609cd|fcf20e6ec68f5fd664425e1544cea48f77a10b08
+[FalconFly](https://falconfly.vogonswiki.com/voodoo1.html)|[diamond-voodoo1-110.zip](https://falconfly.vogonswiki.com/downloads/diamond-voodoo1-110.zip)|383011|1997-10-08 05:20:54|b2268e40|c077c6d1ff8b88777d9aaef4f52e5f73|bdc24cfe30385745a585a5ab581c9eda7d9cdb1e
+[FalconFly](https://falconfly.vogonswiki.com/voodoo1.html)|[orchid-righteous3D-v30000.zip](https://falconfly.vogonswiki.com/downloads/orchid-righteous3D-v30000.zip)|383011|1997-10-08 05:20:54|b2268e40|c077c6d1ff8b88777d9aaef4f52e5f73|bdc24cfe30385745a585a5ab581c9eda7d9cdb1e
+[Extreme Assault Demo](https://www.dosgamesarchive.com/file/extreme-assault/xa_demo)|[xa_demo.zip](https://image.dosgamesarchive.com/games/xa_demo.zip)|344351|1997-06-27 18:24:04|b822607d|3be9ea501aed7a053be4f28ff24ceefa|dba2449e6ed33b5ab5c706117abad3132ade10b7
+[FalconFly](https://falconfly.vogonswiki.com/voodoo1.html)|[diamond-voodoo1-108.zip](https://falconfly.vogonswiki.com/downloads/diamond-voodoo1-108.zip)|338207|1997-04-16 17:17:52|3954fbd7|50ea8e8ea6d4921cb9924680b080023f|b1ee87b95400d29498848c167346ee7ba71d9ba5
+[VOGONS Driver](https://www.vogonsdrivers.com/getfile.php?fileid=158&amp;menustate=2,1)|[Diamond+Monster+3D.7z](https://www.vogonsdrivers.com/files/downloader.php?fileid=158)|338207|1997-04-16 17:17:52|3954fbd7|50ea8e8ea6d4921cb9924680b080023f|b1ee87b95400d29498848c167346ee7ba71d9ba5
+[GTA 3dfx Demo](https://www.dosgamesarchive.com/file/grand-theft-auto/gta3dfx)|[gta3dfx.zip](https://image.dosgamesarchive.com/games/gta3dfx.zip)|338207|1997-04-16 17:17:52|3954fbd7|50ea8e8ea6d4921cb9924680b080023f|b1ee87b95400d29498848c167346ee7ba71d9ba5
+[Phil: Screamer 2](https://www.philscomputerlab.com/screamer-2--bleifuss.html)|[glide2x.ovl](https://www.philscomputerlab.com/uploads/3/7/2/3/37231621/glide2x.ovl)|207984|????-??-?? ??:??:??|0cc56bea|5da316efac600e8cc4a4bd189b7dcfae|3c735096e58d54e5c86a72e3e2270706ead67c24
