@@ -4,6 +4,7 @@
 | Bedlam                                                  |          | Yes      |                                          |
 | Bubble Bobble also featuring Rainbow Islands            | Yes      |          |                                          |
 | Bust-A-Move 2: Arcade Edition                           | Yes      | Yes      |                                          |
+| Burnout: Championship Drag Racing                       | Yes      | Yes      | Movie files on CD                        |
 | Command & Conquer                                       | Yes      |          | No-CD setup is possible, but complicated |
 | Command & Conquer: The Covert Operations                | Yes      |          |                                          |
 | Command & Conquer: Red Alert                            | Yes      |          |                                          |
@@ -16,6 +17,7 @@
 | Elder Scrolls Legend, An: Battlespire                   |          | Yes      | Movie files on CD                        |
 | Elder Scrolls, The: Arena                               | Yes      |          |                                          |
 | Even More Incredible Machine, The                       |          | Yes      |                                          |
+| Gender Wars                                             | Yes      | Yes      | Movie files on CD                        |
 | Gobliiins                                               | Yes      | Yes      |                                          |
 | Gobliins 2: The Prince Buffoon                          | Yes      | Yes      |                                          |
 | Goblins 3                                               | Yes      | Yes      |                                          |
@@ -61,6 +63,7 @@
 | Under a Killing Moon                                    | Yes      |          |                                          |
 | Warcraft II: Tides of Darkness + Beyond the Dark Portal | Yes      | Yes      |                                          |
 | William Shatner's TekWar                                | Yes      | Yes      |                                          |
+| XCar: Experimental Racing                               | Yes      | Yes      |                                          |
 
 ### Games that use a no-CD setup
 
@@ -70,6 +73,7 @@ These games were sourced from a CD, and normally require the disc to run, but ha
 - Elder Scrolls II, The: Daggerfall
 - Freddy Pharkas: Frontier Pharmacist
 - Gabriel Knight: Sins of the Fathers
+- NIRA: Intense Import Drag Racing
 - Quest for Glory: Shadows of Darkness
 - Realms of the Haunting
 - Sam & Max Hit the Road
