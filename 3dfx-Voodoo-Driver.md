@@ -1,7 +1,7 @@
 The file GLIDE2X.OVL from a 3dfx driver package often needs to get added to a DOS game package that uses 3dfx Voodoo graphics rendering.
 
-Here's a ZIP file containing all versions of GLIDE2X.OVL listed below:
-[glide2x ovl versions.zip](https://github.com/user-attachments/files/29219178/glide2x.ovl.versions.zip)
+ZIP file containing all versions of GLIDE2X.OVL listed below:
+[glide2x ovl versions.zip](https://github.com/user-attachments/files/29308733/glide2x.ovl.versions.zip)
 
 Here is a list of websites with downloads containing various versions of GLIDE2X.OVL released for the 3Dfx Voodoo Graphics. Some of the entries provide the exact same file. The list is sorted by version. So far, file size uniquely identifies a version of GLIDE2X.OVL.
 
@@ -14,7 +14,9 @@ Site&nbsp;Link&nbsp;&nbsp;&nbsp;&nbsp;                                          
 [FalconFly](https://falconfly.vogonswiki.com/voodoo1.html)                             |[voodoo1-216.zip](https://falconfly.vogonswiki.com/downloads/voodoo1-216.zip)                                 |2.46        |389883|1998-07-07 06:25:36|d62f0cc3|ba2d5c29215af92b22e4a3cae95609cd|fcf20e6ec68f5fd664425e1544cea48f77a10b08
 [FalconFly](https://falconfly.vogonswiki.com/voodoo1.html)                             |[diamond-voodoo1-110.zip](https://falconfly.vogonswiki.com/downloads/diamond-voodoo1-110.zip)                 |2.43        |383011|1997-10-08 05:20:54|b2268e40|c077c6d1ff8b88777d9aaef4f52e5f73|bdc24cfe30385745a585a5ab581c9eda7d9cdb1e
 [FalconFly](https://falconfly.vogonswiki.com/voodoo1.html)                             |[orchid-righteous3D-v30000.zip](https://falconfly.vogonswiki.com/downloads/orchid-righteous3D-v30000.zip)     |2.43        |383011|1997-10-08 05:20:54|b2268e40|c077c6d1ff8b88777d9aaef4f52e5f73|bdc24cfe30385745a585a5ab581c9eda7d9cdb1e
+[DOS Days](https://dosdays.co.uk/topics/Manufacturers/3dfx/3dfx_voodoo.php)            |[maxi_gamer_3d.zip](https://dosdays.co.uk/media/3dfx/voodoo1/maxi_gamer_3d.zip)                               |2.43        |383011|1997-10-08 05:20:54|b2268e40|c077c6d1ff8b88777d9aaef4f52e5f73|bdc24cfe30385745a585a5ab581c9eda7d9cdb1e
 [Archimedean Dynasty 3dfx Patch](https://soggi.org/misc/3dfx-voodoo-game-patches.htm)  |[Archimedean-Dynasty_3dfx.7z](https://soggi.org/files/misc/game-patches/Archimedean-Dynasty_3dfx.7z)          |2.42        |348791|1997-09-12 19:02:18|59fe3338|341b8f5d82daa46fd1ce236300317c3c|331e01dd4ab66c6acac3f2ffa62aae5e9dfdfb8e
+[DOS Days](https://dosdays.co.uk/topics/Manufacturers/3dfx/3dfx_voodoo.php)            |[PURE3D_1_2.7z](https://dosdays.co.uk/media/3dfx/voodoo1/PURE3D_1_2.7z)                                       |2.4         |377959|1997-07-22 02:17:38|588ee366|dded2032ddf8e9db03d90ef1d19fb9c8|9897abfbbd847ae3b09b2215e34c306c6e814355
 [Extreme Assault Demo](https://www.dosgamesarchive.com/file/extreme-assault/xa_demo)   |[xa_demo.zip](https://image.dosgamesarchive.com/games/xa_demo.zip)                                            |2.31        |344351|1997-06-27 18:24:04|b822607d|3be9ea501aed7a053be4f28ff24ceefa|dba2449e6ed33b5ab5c706117abad3132ade10b7
 [FalconFly](https://falconfly.vogonswiki.com/voodoo1.html)                             |[diamond-voodoo1-108.zip](https://falconfly.vogonswiki.com/downloads/diamond-voodoo1-108.zip)                 |2.3         |338207|1997-04-16 17:17:52|3954fbd7|50ea8e8ea6d4921cb9924680b080023f|b1ee87b95400d29498848c167346ee7ba71d9ba5
 [VOGONS Driver](https://www.vogonsdrivers.com/getfile.php?fileid=158&amp;menustate=2,1)|[Diamond+Monster+3D.7z](https://www.vogonsdrivers.com/files/downloader.php?fileid=158)                        |2.3         |338207|1997-04-16 17:17:52|3954fbd7|50ea8e8ea6d4921cb9924680b080023f|b1ee87b95400d29498848c167346ee7ba71d9ba5
